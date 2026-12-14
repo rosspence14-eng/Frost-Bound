@@ -1,0 +1,17 @@
+name: Feature request
+description: Suggest a focused improvement or gameplay feature.
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Proposal
+      description: Explain the idea and the player problem it solves.
+    validations:
+      required: true
+  - type: textarea
+    id: design
+    attributes:
+      label: Design notes
+      description: Add optional implementation, balance, or asset considerations.
